@@ -81,6 +81,7 @@ ASPNETCORE_ENVIRONMENT=Production
 ```
 
 > ✅ Ces variables seront lues automatiquement par .NET au démarrage (via `Environment`).
+> Elle peuvent être changer librement pour suivre la db crée
 
 ---
 
