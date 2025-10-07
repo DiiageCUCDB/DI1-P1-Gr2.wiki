@@ -58,6 +58,7 @@ Contenu du dossier une fois extrait :
 Télécharge la dernière release depuis GitHub :
 
 ```powershell
+New-Item -Path "C:\deploy" -ItemType Directory -Force
 Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
 Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
 ```
