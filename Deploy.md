@@ -1,68 +1,6 @@
-<h1>🚀 Guide de Déploiement — WSS Server (.NET 9) sur Windows Server</h1>
-<blockquote>
-<p><strong>Objectif :</strong> Déployer et maintenir le serveur <strong>WSS</strong> sous <strong>Windows Server</strong>, de manière stable, sécurisée et automatisée.</p>
-</blockquote>
-<hr>
-<h2>🧭 Aperçu</h2>
-<p>Le <strong>WSS Server</strong> est une application <strong>.NET 9</strong> auto-hébergée (via <strong>Kestrel</strong>), communiquant en <strong>HTTP/HTTPS</strong> et <strong>SignalR (WebSocket)</strong>.<br>
-La base de données utilisée est <strong>PostgreSQL</strong>, et les schémas sont gérés automatiquement via <strong>EF Core</strong>.</p>
-<hr>
-<h2>🧩 Prérequis système</h2>
-<h3>🖥️ Système d’exploitation</h3>
-<ul>
-<li>
-<p><strong>Windows</strong></p>
-</li>
-<li>
-<p>Compte administrateur local</p>
-</li>
-<li>
-<p>Accès Internet pour téléchargement de releases</p>
-</li>
-</ul>
-<h3>🔧 Logiciels requis</h3>
-
-Outil | Version minimale | Installation
--- | -- | --
-.NET SDK (facultatif) | 9.x | Télécharger SDK ou Runtime
-PostgreSQL | 14+ | Télécharger PostgreSQL
-PowerShell 7+ | 7.2+ | Télécharger PowerShell
-NSSM (facultatif, recommandé) | latest | NSSM (pour créer un service Windows facilement)
-<hr>
-<h2>🔒 Bonnes pratiques OPS</h2>
-<p>🧩 <strong>CI/CD</strong></p>
-</blockquote>
-<ul>
-<li>
-<p>Le workflow GitHub (<code>Release &amp; Changelog</code>) publie automatiquement les binaires et changelogs.</p>
-</li>
-<li>
-<p>Il suffit de télécharger la release correspondante depuis GitHub pour mise à jour.</p>
-</li>
-</ul>
-<hr>
-🗂️ Structure du binaire
-
-Depuis le workflow GitHub Actions, les artefacts produits sont compressés dans :
-<h2>🧾 Résumé rapide (TL;DR)</h2>
-<pre><code class="language-powershell">Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
-Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
-nssm install WSS-Server "C:\WSS\Server\Server.exe"
-nssm start WSS-Server
-</code></pre>
-<hr>
-<h2>🏷️ Tags 📚</h2>
-<p>#deployment #dotnet #windows-server #systemd-alternative #nssm #postgresql #ops #semantic-release #self-contained</p>
-<hr>
-<p>Souhaites-tu que je t’ajoute une <strong>section “🧑‍💻 rollback rapide”</strong> (revenir à une version précédente du serveur via backup automatique ou GitHub Releases) ?<br>
-C’est souvent utile en production pour restaurer en 1 commande.</p></body></html>Parfait 👍 Voici la **version complète du guide de déploiement pour Windows Server**, adaptée à un environnement d’exploitation typique (Windows Server 2022 + PostgreSQL).
-Elle suit la même logique que la version Linux, mais en utilisant les outils et conventions Windows.
-
----
-
 # 🚀 Guide de Déploiement — WSS Server (.NET 9) sur Windows Server
 
-> **Objectif :** Déployer et maintenir le serveur **WSS** sous **Windows Server**, de manière stable, sécurisée et automatisée.
+> **Objectif :** Déployer et maintenir le serveur **WSS** sous **Windows**, de manière stable, sécurisée et automatisée.
 
 ---
 
@@ -77,7 +15,7 @@ La base de données utilisée est **PostgreSQL**, et les schémas sont gérés a
 
 ### 🖥️ Système d’exploitation
 
-* **Windows Server 2022** (ou 2019)
+* **Windows Server**
 * Compte administrateur local
 * Accès Internet pour téléchargement de releases
 
