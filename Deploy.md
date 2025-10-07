@@ -44,7 +44,7 @@ NSSM (facultatif, recommandé) | latest | NSSM (pour créer un service Windows f
 </ul>
 <hr>
 <h2>🧾 Résumé rapide (TL;DR)</h2>
-<pre><code class="language-powershell">Invoke-WebRequest -Uri "https://github.com/&lt;ORG&gt;/&lt;REPO&gt;/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
+<pre><code class="language-powershell">Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
 Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
 nssm install WSS-Server "C:\WSS\Server\Server.exe"
 nssm start WSS-Server
@@ -119,7 +119,7 @@ Contenu du dossier une fois extrait :
 Télécharge la dernière release depuis GitHub :
 
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/<ORG>/<REPO>/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
+Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
 Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
 ```
 
@@ -282,7 +282,7 @@ dotnet ef database update --project C:\WSS\Server\Server.csproj
 2. **Télécharger la nouvelle version :**
 
    ```powershell
-   Invoke-WebRequest -Uri "https://github.com/<ORG>/<REPO>/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
+   Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
    Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
    ```
 
@@ -333,7 +333,7 @@ dotnet ef database update --project C:\WSS\Server\Server.csproj
 ## 🧾 Résumé rapide (TL;DR)
 
 ```powershell
-Invoke-WebRequest -Uri "https://github.com/<ORG>/<REPO>/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
+Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
 Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
 nssm install WSS-Server "C:\WSS\Server\Server.exe"
 nssm start WSS-Server
