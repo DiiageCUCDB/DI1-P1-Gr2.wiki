@@ -28,8 +28,6 @@ Outil | Version minimale | Installation
 PostgreSQL | 14+ | Télécharger PostgreSQL
 PowerShell 7+ | 7.2+ | Télécharger PowerShell
 NSSM (facultatif, recommandé) | latest | NSSM (pour créer un service Windows facilement)
-
-
 <hr>
 <h2>🔒 Bonnes pratiques OPS</h2>
 <p>🧩 <strong>CI/CD</strong></p>
@@ -43,6 +41,9 @@ NSSM (facultatif, recommandé) | latest | NSSM (pour créer un service Windows f
 </li>
 </ul>
 <hr>
+🗂️ Structure du binaire
+
+Depuis le workflow GitHub Actions, les artefacts produits sont compressés dans :
 <h2>🧾 Résumé rapide (TL;DR)</h2>
 <pre><code class="language-powershell">Invoke-WebRequest -Uri "https://github.com/Diiage2028/DI1-P1-Gr2/releases/latest/download/server-win-x64.zip" -OutFile "C:\deploy\server.zip"
 Expand-Archive -Path "C:\deploy\server.zip" -DestinationPath "C:\WSS\Server" -Force
