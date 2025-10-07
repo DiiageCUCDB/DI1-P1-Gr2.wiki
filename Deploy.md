@@ -246,7 +246,7 @@ dotnet ef database update --project C:\WSS\Server\Server.csproj
 
 ---
 
-## 🔒 Bonnes pratiques OPS
+## 🔒 Bonnes pratiques
 
 > 🧱 **Base de données**
 
@@ -257,11 +257,6 @@ dotnet ef database update --project C:\WSS\Server\Server.csproj
 
 * Utiliser un certificat valide (ACME, Let’s Encrypt, etc.)
 * Mettre à jour `appsettings.Production.json` pour pointer vers le `.pfx`.
-
-> 🪶 **Supervision**
-
-* Intégrer **Windows Event Viewer**, **Grafana Agent**, ou **Elastic Agent** pour logs.
-* Planifier un backup PostgreSQL (via `pg_dump`).
 
 > 🧩 **CI/CD**
 
