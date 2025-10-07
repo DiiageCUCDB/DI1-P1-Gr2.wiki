@@ -88,10 +88,10 @@ ASPNETCORE_ENVIRONMENT=Production
 
 ### 3. Tester localement le serveur
 
-Ouvre PowerShell dans `C:\WSS\Server` :
+Ouvre PowerShell dans `C:\WSS\Server\server-win` :
 
 ```powershell
-cd C:\WSS\Server
+cd C:\WSS\Server\server-win
 .\Server.exe
 ```
 
