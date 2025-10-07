@@ -11,7 +11,7 @@ La base de données utilisée est <strong>PostgreSQL</strong>, et les schémas s
 <h3>🖥️ Système d’exploitation</h3>
 <ul>
 <li>
-<p><strong>Windows Server 2022</strong> (ou 2019)</p>
+<p><strong>Windows</strong></p>
 </li>
 <li>
 <p>Compte administrateur local</p>
