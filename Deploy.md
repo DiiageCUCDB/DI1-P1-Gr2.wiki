@@ -32,40 +32,6 @@ NSSM (facultatif, recommandé) | latest | NSSM (pour créer un service Windows f
 
 <hr>
 <h2>🔒 Bonnes pratiques OPS</h2>
-<blockquote>
-<p>🧱 <strong>Base de données</strong></p>
-</blockquote>
-<ul>
-<li>
-<p>Restreindre l’accès réseau à PostgreSQL via pare-feu ou tunnel SSH.</p>
-</li>
-<li>
-<p>Utiliser un utilisateur applicatif avec privilèges minimaux.</p>
-</li>
-</ul>
-<blockquote>
-<p>🔐 <strong>Sécuriser HTTPS</strong></p>
-</blockquote>
-<ul>
-<li>
-<p>Utiliser un certificat valide (ACME, Let’s Encrypt, etc.)</p>
-</li>
-<li>
-<p>Mettre à jour <code>appsettings.Production.json</code> pour pointer vers le <code>.pfx</code>.</p>
-</li>
-</ul>
-<blockquote>
-<p>🪶 <strong>Supervision</strong></p>
-</blockquote>
-<ul>
-<li>
-<p>Intégrer <strong>Windows Event Viewer</strong>, <strong>Grafana Agent</strong>, ou <strong>Elastic Agent</strong> pour logs.</p>
-</li>
-<li>
-<p>Planifier un backup PostgreSQL (via <code>pg_dump</code>).</p>
-</li>
-</ul>
-<blockquote>
 <p>🧩 <strong>CI/CD</strong></p>
 </blockquote>
 <ul>
